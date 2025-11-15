@@ -6,7 +6,7 @@ class Bicicleta extends Vehiculo{
         this.tipo=tipo;
     }
     arrancar(){
-        return `Para arrancar la bicicleta marca ${this.marca} de color ${this.color} y tipo ${this.tipo} se debe impulsar con los pedales ganando velocidad para luego empezar a pedalear de forma continua`;
+        return `Para arrancar la bicicleta marca ${this.marca} de color ${this.color} y tipo ${this.tipo}, se debe impulsar con los pedales ganando velocidad para luego empezar a pedalear de forma continua`;
     }
 }
 
